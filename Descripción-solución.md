@@ -20,9 +20,12 @@ Un ejemplo común de uso del patrón Flyweight es en aplicaciones gráficas, don
 <!-- notionvc: fac18b88-6029-41de-a70b-728b057ad49f --><!--EndFragment-->
 </body>
 </html>
+
 # Patron flyweight
+
 ![image](https://github.com/melissagomezgomez/PatronesDise-o/assets/66686067/f3f9d055-abf7-4845-90f1-e5463168b366)
-![image](https://github.com/melissagomezgomez/PatronesDise-o/assets/66686067/cd19938a-67a8-44cc-ac37-edbf75d1bf99)
+1[image](https://github.com/melissagomezgomez/PatronesDise-o/assets/66686067/cd19938a-67a8-44cc-ac37-edbf75d1bf99)
+
 # Código
 Supongamos que tenemos un recetario que contiene recetas que están
 en diferentes colecciones como carne; sopas; ensaladas; o en diferentes
